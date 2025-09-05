@@ -1,0 +1,9 @@
+python-dotenv
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+psycopg2-binary
+sqlalchemy-cockroachdb
+pydantic
+pydantic-settings
